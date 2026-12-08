@@ -2,7 +2,7 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE = "https://pfigueiredo.github.io/CICSR_REAA/"
+BASE = "https://ciscreaa.org/"
 OUT = Path(__file__).resolve().parent.parent / "presentation" / "assets" / "screenshots"
 OUT.mkdir(parents=True, exist_ok=True)
 
