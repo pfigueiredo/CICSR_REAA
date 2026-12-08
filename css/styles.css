@@ -19,11 +19,23 @@
   --muted: #665E52;
   --line: rgba(127, 98, 52, 0.36);
 
+  --hero-field: var(--burgundy);
+  --hero-shade: rgba(105, 27, 36, 0.89);
+  --map-field: var(--navy-deep);
+  --map-shade: rgba(8, 16, 28, 0.95);
+
   --serif: Georgia, "Times New Roman", Times, serif;
   --sans: "Trebuchet MS", Arial, sans-serif;
 
   --content: 1160px;
   --radius: 0px;
+}
+
+html[data-palette="swapped"] {
+  --hero-field: var(--navy-deep);
+  --hero-shade: rgba(8, 16, 28, 0.89);
+  --map-field: var(--burgundy);
+  --map-shade: rgba(105, 27, 36, 0.95);
 }
 
 * {
@@ -159,6 +171,51 @@ a {
   font-family: var(--sans);
 }
 
+.palette-toggle {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--gold-dark);
+  background: var(--paper);
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.palette-toggle:hover,
+.palette-toggle[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--burgundy);
+}
+
+.palette-swatches {
+  display: inline-flex;
+  width: 22px;
+  height: 14px;
+  border: 1px solid var(--gold-dark);
+}
+
+.palette-swatches span {
+  flex: 1;
+}
+
+.palette-swatches span:first-child {
+  background: var(--hero-field);
+}
+
+.palette-swatches span:last-child {
+  background: var(--map-field);
+}
+
 /* HERO */
 
 .hero {
@@ -173,9 +230,9 @@ a {
   text-align: center;
   color: var(--paper);
   background:
-    linear-gradient(rgba(8,16,28,.88), rgba(8,16,28,.9)),
+    linear-gradient(var(--hero-shade), var(--hero-shade)),
     radial-gradient(circle at 50% 35%, rgba(176,138,74,.28), transparent 360px),
-    var(--navy-deep);
+    var(--hero-field);
   border-bottom: 6px solid var(--gold-dark);
 }
 
@@ -226,7 +283,7 @@ a {
   border-radius: 50%;
   background:
     radial-gradient(circle, rgba(176,138,74,.16), transparent 60%),
-    rgba(8, 16, 28, .7);
+    var(--hero-shade);
 }
 
 .seal-ring span {
@@ -358,8 +415,8 @@ h1 span {
 .section-dark {
   color: var(--paper);
   background:
-    linear-gradient(rgba(17,26,42,.94), rgba(17,26,42,.96)),
-    var(--navy);
+    linear-gradient(var(--map-shade), var(--map-shade)),
+    var(--map-field);
   border-top: 6px solid var(--gold-dark);
   border-bottom: 6px solid var(--gold-dark);
 }
@@ -485,8 +542,8 @@ h1 span {
     radial-gradient(ellipse 72% 58% at 50% 52%, rgba(213,183,121,.08), transparent 72%),
     linear-gradient(90deg, rgba(213,183,121,.06) 1px, transparent 1px),
     linear-gradient(0deg, rgba(213,183,121,.06) 1px, transparent 1px),
-    rgba(255,255,255,.03);
-  background-size: auto, 44px 44px, 44px 44px;
+    var(--map-field);
+  background-size: auto, 44px 44px, 44px 44px, auto;
   overflow: hidden;
 }
 
@@ -1007,7 +1064,7 @@ textarea {
   color: var(--paper);
   background:
     radial-gradient(circle at 50% 0%, rgba(176, 138, 74, 0.18), transparent 55%),
-    var(--navy-deep);
+    var(--hero-field);
   border-bottom: 6px solid var(--gold-dark);
 }
 
