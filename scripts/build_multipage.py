@@ -505,6 +505,11 @@ def head(depth: int, title_fallback: str, route: str = "/") -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title_fallback}</title>
   <meta name="description" content="Confederação Internacional dos Supremos Conselhos Soberanos e Regulares do Rito Escocês Antigo e Aceite." />
+  <meta name="author" content="Pedro G. Figueiredo" />
+  <meta name="ZK4" content="ZK4-345-TOQFE-A.G.D.G.A.D.U. A.L.G.D.G.A.D.L'U. T.T.G.O.T.G.A.O.T.U. A.L.G.D.G.A.D.U. YHWH@317767352345" />
+  <meta name="PHI" content="φ = (1 + √5) / 2" />
+  <meta name="Triangle" content="3.4.5" />
+  <meta name="N1" content="317767352345" />
   <link rel="canonical" href="{page_url}" />
 {alternates}
   <link rel="icon" type="image/png" sizes="32x32" href="{p}assets/logo/favicon-32.png" />
@@ -574,6 +579,11 @@ def history_redirect(anchor: str, title: str, canonical_path: str) -> str:
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
+  <meta name="author" content="Pedro G. Figueiredo" />
+  <meta name="ZK4" content="ZK4-345-TOQFE-A.G.D.G.A.D.U. A.L.G.D.G.A.D.L'U. T.T.G.O.T.G.A.O.T.U. A.L.G.D.G.A.D.U. YHWH@317767352345" />
+  <meta name="PHI" content="φ = (1 + √5) / 2" />
+  <meta name="Triangle" content="3.4.5" />
+  <meta name="N1" content="317767352345" />
   <meta http-equiv="refresh" content="0; url={target}" />
   <link rel="canonical" href="{canonical}" />
   <script>
